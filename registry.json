@@ -1,5 +1,38 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-13T00:00:00Z",
-  "plugins": []
+  "registry_version": 1,
+  "plugins": [
+    {
+      "id": "salary",
+      "name": "实时工资",
+      "version": "1.0.1",
+      "kind": "data",
+      "min_host_version": "0.1.0",
+      "description": "按月薪与班次实时估算今日工资，并与搭子面板联动。",
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261213-2109/salary-v1.0.1-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v1.0.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "9fd66a812a0a0bcfdb5fb1736587c15036d70fcf0fd723f0f76329461d9a70f9"
+    },
+    {
+      "id": "wallpaper",
+      "name": "壁纸联动",
+      "version": "2.0.1",
+      "kind": "sidecar",
+      "min_host_version": "0.1.0",
+      "description": "独立窗口壁纸联动 Sidecar，支持本地壁纸与 Wallpaper Engine 控制及亮度主题同步。",
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261213-2109/wallpaper-v2.0.1-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v2.0.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "2abacf237d374cf2d082ae7de5cdcf940c866e83e5cdeb9c7559345a479f8306"
+    },
+    {
+      "id": "notify",
+      "name": "微信 / QQ / 飞书 / 企微",
+      "version": "1.0.0",
+      "kind": "data",
+      "min_host_version": "0.1.0",
+      "description": "监听微信与 QQ 消息通知，支持灵动岛弹窗、隐私模式旁侧小图标及最近通知直达。",
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261213-2109/notify-v1.0.0-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v1.0.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "9b4c119f2e61b2682198d56b8002c44be12dc453055a7c45f38c4ff878e0043e"
+    }
+  ]
 }
