@@ -35,17 +35,6 @@
       "sha256": "e1c26be85eda28ae410794bd47ef8a7d172694b1afed20cd8408de6eaa6a0d09"
     },
     {
-      "id": "startup",
-      "name": "序曲",
-      "version": "2.0.0",
-      "kind": "sidecar",
-      "min_host_version": "0.1.0",
-      "description": "Lumi（微光）开机启动顺序调度、备份恢复与全屏 3D 机甲开屏动画 Sidecar 插件",
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261215-0139/startup-v2.0.0-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.0.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "2888b93e3b4204218a1396c6678a78873fa45ce11e28fbe5e74806938699b503"
-    },
-    {
       "id": "netguard",
       "name": "静界",
       "version": "1.0.0",
@@ -55,6 +44,17 @@
       "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261215-0139/netguard-v1.0.0-x86_64-pc-windows-msvc.zip",
       "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.0-x86_64-pc-windows-msvc.zip",
       "sha256": "94cbdd2322f6119debd9ab5dde0a2329f2265d94d96df93fe286fdabc7b90323"
+    },
+    {
+      "id": "startup",
+      "name": "序曲",
+      "version": "2.1.1",
+      "kind": "sidecar",
+      "min_host_version": "0.1.0",
+      "description": "Lumi（微光）开机启动顺序调度、备份恢复与全屏 3D 机甲开屏动画 Sidecar 插件",
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-startup-v2.1.1/startup-v2.1.1-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "0d2f5a504dbcbb7487cecf22d7d1a7ab7e2f89a4f278699caddde097a0e72569"
     }
   ]
 }
