@@ -4,7 +4,7 @@
     {
       "id": "salary",
       "name": "碎银几两",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
@@ -20,15 +20,15 @@
         "发薪日倒计时、收入里程碑和一键隐藏金额"
       ],
       "latest_change": "新增收入页、带薪休息计时、午休扣除和单日加班记录。",
-      "size_bytes": 282653,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261219-0412/salary-v2.2.0-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "8b223a75b5a42a4e06859d4afac365049a3f605a242a35973d3078da74bccb16"
+      "size_bytes": 289114,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/salary-v2.2.1-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "bedb4196f194b8b7a67d2318fd15bea8044b48506a37bb76a9cf0f6d8c7a66e8"
     },
     {
       "id": "wallpaper",
       "name": "光影随行",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -44,15 +44,15 @@
         "独立窗口进程，不阻塞主程序渲染"
       ],
       "latest_change": "重构独立管理窗口，新增壁纸亮度主题自动同步",
-      "size_bytes": 6749381,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261219-0412/wallpaper-v3.0.1-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "184852218e7e2f164b77085a52c5faba983ccc1ef37a0815586c836e350d0f36"
+      "size_bytes": 6898363,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/wallpaper-v3.0.2-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "420d150cc679f421d1487b96542b4e783f393cbd22f496cc2695b8f56c191200"
     },
     {
       "id": "notify",
       "name": "消息捕手",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
@@ -68,15 +68,15 @@
         "点击通知卡片一键聚焦对应聊天窗口"
       ],
       "latest_change": "新增飞书与企微适配，优化隐私模式动画",
-      "size_bytes": 10108174,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261219-0412/notify-v2.0.1-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "31768dcafc167ce884ba8f4677a4a216828b57cdc19ea18969c854f213b42a08"
+      "size_bytes": 10120030,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/notify-v2.0.2-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "18de8b21fde461d6151a330d06347866188d7435ae44f93a5179d34f0689e0b1"
     },
     {
       "id": "startup",
       "name": "序曲",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -92,15 +92,15 @@
         "一键备份与恢复本机启动项快照"
       ],
       "latest_change": "优化启动项快照格式，提升冷启动稳定性",
-      "size_bytes": 7066150,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261219-0412/startup-v2.1.2-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "19f95fca702001ad2b04f11f4c33856700cf7fc828d336cef1b9ab55c172fd65"
+      "size_bytes": 7257116,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/startup-v2.1.3-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "a3033c3db6e0d7d08a4cc477e8bf00b773bca96daab1e181579120129f78c320"
     },
     {
       "id": "netguard",
       "name": "静界",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -116,10 +116,36 @@
         "内置 GitHub Release 最新版本代查"
       ],
       "latest_change": "正式版发布，支持一键断网与临时放行",
-      "size_bytes": 7485007,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261219-0412/netguard-v1.0.1-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "278b7701b16d5035f24bd626b0a383a77ed0f19eaecba731a76c8a4f010cd461"
+      "size_bytes": 7669537,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/netguard-v1.0.2-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "342929a2a400bae804989585b5b8aa91c515ef434e94f9fbe38f7b405e918327"
+    },
+    {
+      "id": "moyu-buddy",
+      "name": "摸鱼搭子",
+      "version": "1.0.6",
+      "kind": "sidecar",
+      "runtime": "Sidecar",
+      "min_host_version": "0.1.0",
+      "icon": {
+        "key": "eye",
+        "accent": "#38BDF8",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/icons/moyu-buddy-1.0.6.png",
+        "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098"
+      },
+      "summary": "本地摄像头智能望风、无痕切屏静音、兜底工作软件与灵动岛小表情联动。",
+      "description": "本地视觉望风（画面不落盘，身份特征按需加密保存）：发现身后有人靠近时瞬间精准静音、无痕隐身/最小化/关闭摸鱼软件，并切换或自动启动兜底工作软件；支持全局快捷键一键恢复原样，并与 Lumi 灵动岛小表情深度联动。",
+      "highlights": [
+        "L1 运动门控 + 本地 ONNX 人脸识别，支持可选的本人排除与人物标记",
+        "支持无痕隐身 / 最小化 / 强制关闭进程、Core Audio 精准静音与兜底工作软件启动",
+        "内置现场快照与全局快捷键 Ctrl+Shift+R 一键恢复原样，联动 Lumi 放哨/预警/装乖表情"
+      ],
+      "latest_change": "新增离线身份守护和人物分级 · 本地摄像头识别、无痕隐身与快照恢复、兜底软件拉起及灵动岛小表情联动",
+      "size_bytes": 21036754,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/moyu-buddy-v1.0.6-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.0.6-x86_64-pc-windows-msvc.zip",
+      "sha256": "921469ef3228acdd2d69daf9058e75a44fa4a786478c2abbacf254483848e925"
     }
   ]
 }
