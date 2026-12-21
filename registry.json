@@ -124,14 +124,14 @@
     {
       "id": "moyu-buddy",
       "name": "摸鱼搭子",
-      "version": "1.0.6",
+      "version": "1.2.0",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "eye",
         "accent": "#38BDF8",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/icons/moyu-buddy-1.0.6.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-moyu-buddy-v1.2.0/icons/moyu-buddy-1.2.0.png",
         "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098"
       },
       "summary": "本地摄像头智能望风、无痕切屏静音、兜底工作软件与灵动岛小表情联动。",
@@ -142,10 +142,10 @@
         "内置现场快照与全局快捷键 Ctrl+Shift+R 一键恢复原样，联动 Lumi 放哨/预警/装乖表情"
       ],
       "latest_change": "新增离线身份守护和人物分级 · 本地摄像头识别、无痕隐身与快照恢复、兜底软件拉起及灵动岛小表情联动",
-      "size_bytes": 21036754,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261221-0500/moyu-buddy-v1.0.6-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.0.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "921469ef3228acdd2d69daf9058e75a44fa4a786478c2abbacf254483848e925"
+      "size_bytes": 24294367,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-moyu-buddy-v1.2.0/moyu-buddy-v1.2.0-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "5a207dbacf082d9bfe520a997228d0d701903b83a0cc0e9ca3a62b3e6d812e1f"
     }
   ]
 }
