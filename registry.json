@@ -4,7 +4,7 @@
     {
       "id": "salary",
       "name": "碎银几两",
-      "version": "2.2.3",
+      "version": "2.2.5",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
@@ -20,15 +20,15 @@
         "发薪日倒计时、收入里程碑和一键隐藏金额"
       ],
       "latest_change": "新增收入页、带薪休息计时、午休扣除和单日加班记录。",
-      "size_bytes": 289339,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/salary-v2.2.3-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.3-x86_64-pc-windows-msvc.zip",
-      "sha256": "017e797bd28dc40ee96cf740e6585456adcb5005e93d0635be5506276f157ac5"
+      "size_bytes": 289124,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/salary-v2.2.5-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.5-x86_64-pc-windows-msvc.zip",
+      "sha256": "c7b77a92e699814487be3aa66f3c06b3d3eff5c5afd8829fd7105d1e03d74d4e"
     },
     {
       "id": "wallpaper",
       "name": "光影随行",
-      "version": "3.0.5",
+      "version": "3.0.7",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -44,15 +44,15 @@
         "独立窗口进程，不阻塞主程序渲染"
       ],
       "latest_change": "重构独立管理窗口，新增壁纸亮度主题自动同步",
-      "size_bytes": 6879808,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/wallpaper-v3.0.5-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.5-x86_64-pc-windows-msvc.zip",
-      "sha256": "edf232ca7b81d95b1a784143b80cf4c7c82b818b37e91736682cb22dbb0f6808"
+      "size_bytes": 6895668,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/wallpaper-v3.0.7-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "edec4e09e5868f241d7c67a01606ca3942444bfd952b5df2cd00834aac321d86"
     },
     {
       "id": "notify",
       "name": "消息捕手",
-      "version": "2.0.4",
+      "version": "2.0.6",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
@@ -68,15 +68,15 @@
         "点击通知卡片一键聚焦对应聊天窗口"
       ],
       "latest_change": "新增飞书与企微适配，优化隐私模式动画",
-      "size_bytes": 10121149,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/notify-v2.0.4-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.4-x86_64-pc-windows-msvc.zip",
-      "sha256": "5a4a875e2e965032993224a91fb492a4c4285566e080f0cca45173349327c189"
+      "size_bytes": 10121585,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/notify-v2.0.6-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.6-x86_64-pc-windows-msvc.zip",
+      "sha256": "282f15b411e18e16fe6af678123391e89bc7ea747ec382d7a779e61b953d669e"
     },
     {
       "id": "startup",
       "name": "序曲",
-      "version": "2.1.6",
+      "version": "2.1.8",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -92,15 +92,15 @@
         "一键备份与恢复本机启动项快照"
       ],
       "latest_change": "优化启动项快照格式，提升冷启动稳定性",
-      "size_bytes": 7249735,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/startup-v2.1.6-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "f31dad7365f1906f08ecac538b79cfd23126b938e4691bf383f9415f0346695e"
+      "size_bytes": 7278400,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/startup-v2.1.8-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.8-x86_64-pc-windows-msvc.zip",
+      "sha256": "f0afbc34a069f0af5c3cc4a7a8deb6bccc7e5743cd72ecfbff5896c61cec8a37"
     },
     {
       "id": "netguard",
       "name": "静界",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
@@ -116,22 +116,22 @@
         "内置 GitHub Release 最新版本代查"
       ],
       "latest_change": "正式版发布，支持一键断网与临时放行",
-      "size_bytes": 7686488,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/netguard-v1.0.5-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.5-x86_64-pc-windows-msvc.zip",
-      "sha256": "1c0adcc58652ffd82b87ce3a69fd5cdc81c84a6b59dd3ea63f185d49dfb0dfc1"
+      "size_bytes": 7729678,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/netguard-v1.0.7-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "a11ca14ba664dcf4e5d10ab03b67d63a778d013cef5c31f8def5f09db0b1b11a"
     },
     {
       "id": "moyu-buddy",
       "name": "摸鱼搭子",
-      "version": "1.2.3",
+      "version": "1.2.5",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "eye",
         "accent": "#38BDF8",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/icons/moyu-buddy-1.2.3.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/icons/moyu-buddy-1.2.5.png",
         "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098"
       },
       "summary": "本地摄像头智能望风、无痕切屏静音、兜底工作软件与灵动岛小表情联动。",
@@ -142,22 +142,22 @@
         "内置现场快照与全局快捷键 Ctrl+Shift+R 一键恢复原样，联动 Lumi 放哨/预警/装乖表情"
       ],
       "latest_change": "新增离线身份守护和人物分级 · 本地摄像头识别、无痕隐身与快照恢复、兜底软件拉起及灵动岛小表情联动",
-      "size_bytes": 24295318,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/moyu-buddy-v1.2.3-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.3-x86_64-pc-windows-msvc.zip",
-      "sha256": "e428fabaf77bc8245010bf5a36c29d8106ea704aad2c1140a259f5debb91454a"
+      "size_bytes": 24311179,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/moyu-buddy-v1.2.5-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.5-x86_64-pc-windows-msvc.zip",
+      "sha256": "d103f8400994e166ec98ef7f926b58e9458a1b0c9e923ac4116536d038034035"
     },
     {
       "id": "tarot",
       "name": "星语",
-      "version": "1.1.4",
+      "version": "1.1.6",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "orbit",
         "accent": "#D8B679",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/icons/tarot-1.1.4.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/icons/tarot-1.1.6.png",
         "sha256": "f3cf10cce98d208ab1f3adda0a3e8eeea4123c07f16ac729230715bb55ea7f30"
       },
       "summary": "1909 经典韦特 78 张塔罗占卜，含星尘星盘、物理切牌、3 排全牌桌与 3D 翻牌。",
@@ -168,10 +168,10 @@
         "支持设置中心侧边栏嵌入、独立顶层窗口、深浅主题联动与宿主 AI 推演"
       ],
       "latest_change": "AI 深度推演支持流式显示，断流后切换到离线解读，重置牌阵不再显示旧回复。",
-      "size_bytes": 7726033,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261225-0016/tarot-v1.1.4-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.4-x86_64-pc-windows-msvc.zip",
-      "sha256": "f108d5b39336da0b7fdf4fb50a954b73511e56f2d2f282a34ac2ac9ce485f3eb"
+      "size_bytes": 7754899,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261227-0542/tarot-v1.1.6-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.6-x86_64-pc-windows-msvc.zip",
+      "sha256": "3fe858e659c7b7616b93ff57caa1e5e22a695860a320cd660d8dd9eb37269951"
     }
   ]
 }
