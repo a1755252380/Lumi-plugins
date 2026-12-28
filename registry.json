@@ -4,174 +4,290 @@
     {
       "id": "salary",
       "name": "碎银几两",
-      "version": "2.2.5",
+      "version": "2.2.6",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "coins",
-        "accent": "#F5C16C"
+        "accent": "#F5C16C",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6.svg",
+        "sha256": "bb5b72dd51e58a431c701cc8e8cce9744994fbd0149da08dade8824b1a1597ef",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6-cover.png",
+            "sha256": "68b865c89cdb9aabed7778630e9ed1c347122f12c94fd974ea0d9220199ffb53"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6-cover.svg",
+            "sha256": "bb5b72dd51e58a431c701cc8e8cce9744994fbd0149da08dade8824b1a1597ef"
+          }
+        }
       },
       "summary": "在灵动岛查看今日、当月和本年收入估算。",
       "description": "在灵动岛的「扩展 → 收入」查看当日、月度和年度估算，点击卡片隐藏收入或记录带薪休息。按当前月薪和排班回算，单日加班可覆盖默认时长。",
       "highlights": [
-        "支持弹性工时与大小周实时收益估算",
-        "灵动岛进度条与下班倒计时联动",
-        "发薪日倒计时、收入里程碑和一键隐藏金额"
+        "弹性工时估算",
+        "下班倒计时",
+        "一键隐藏金额"
       ],
       "latest_change": "新增收入页、带薪休息计时、午休扣除和单日加班记录。",
-      "size_bytes": 289124,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/salary-v2.2.5-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.5-x86_64-pc-windows-msvc.zip",
-      "sha256": "a4ff6bafc911afb2fbe240fb82402abfa5bfc4fe7ea2afab094fca307a937434"
+      "size_bytes": 1179774,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-v2.2.6-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.6-x86_64-pc-windows-msvc.zip",
+      "sha256": "6e6d2ec3810d3fe46a2e556fc6ac178ec1b09aa7718da08c3f4833e344e56a8e"
     },
     {
       "id": "wallpaper",
       "name": "光影随行",
-      "version": "3.0.7",
+      "version": "3.0.8",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "layers",
-        "accent": "#6366F1"
+        "accent": "#6366F1",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8.svg",
+        "sha256": "c26aceb278875f4d5c7931a0af3a156fe42821013e5a0c769d179b651d5c8f08",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8-cover.png",
+            "sha256": "e9cd6459a82cb0ba57a9993776cd15779a271ac1e952eaae927e2665d5f4af37"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8-cover.svg",
+            "sha256": "c26aceb278875f4d5c7931a0af3a156fe42821013e5a0c769d179b651d5c8f08"
+          }
+        }
       },
       "summary": "独立壁纸管理与 Wallpaper Engine 联动控制。",
       "description": "独立壁纸管理窗口，支持本地静态/动态壁纸切换，深度对接 Wallpaper Engine 播放控制，并自动采样壁纸色调同步 Lumi 主题。",
       "highlights": [
-        "支持本地壁纸库与 Wallpaper Engine 统一管理",
-        "根据当前壁纸明暗自动同步 Lumi 主题色",
-        "独立窗口进程，不阻塞主程序渲染"
+        "WE 播放联动",
+        "主题自动取色",
+        "独立壁纸窗口"
       ],
       "latest_change": "重构独立管理窗口，新增壁纸亮度主题自动同步",
-      "size_bytes": 6895668,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/wallpaper-v3.0.7-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.7-x86_64-pc-windows-msvc.zip",
-      "sha256": "6865ee95e997f22569e57390df9d831f5380be682510f2d5f191b55991de494e"
+      "size_bytes": 7746379,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-v3.0.8-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.8-x86_64-pc-windows-msvc.zip",
+      "sha256": "f80bd9aa4d23744f5e082725298ac7c707451e166f43a68603a5bce0ea11230e"
     },
     {
       "id": "notify",
       "name": "消息捕手",
-      "version": "2.0.6",
+      "version": "2.0.7",
       "kind": "data",
       "runtime": "Data",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "message",
-        "accent": "#A78BFA"
+        "accent": "#A78BFA",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7.svg",
+        "sha256": "dc8ed2cb552f830a65f603c190b853724ea2d9985c33f71693f69354bf1c16c7",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7-cover.png",
+            "sha256": "47d1226a41716393594c18127b937c411244ab95e979d71d6e2d0494b1c15d84"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7-cover.svg",
+            "sha256": "dc8ed2cb552f830a65f603c190b853724ea2d9985c33f71693f69354bf1c16c7"
+          }
+        }
       },
       "summary": "聚合微信、QQ、飞书与企微通知，支持隐私图标直达。",
       "description": "将微信、QQ、飞书与企业微信消息统一收拢至灵动岛，支持隐私模式隐藏正文，点击卡片一键直达对应聊天窗口。",
       "highlights": [
-        "多端即时消息无感聚合至灵动岛弹窗",
-        "隐私模式仅展示旁侧应用微标，防窥屏",
-        "点击通知卡片一键聚焦对应聊天窗口"
+        "多端消息聚合",
+        "隐私模式",
+        "直达聊天窗口"
       ],
       "latest_change": "新增飞书与企微适配，优化隐私模式动画",
-      "size_bytes": 10121586,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/notify-v2.0.6-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "90d89e6e9dfbdafa0b4a514db468a7301827313a278b0e6388fd1fbbf718199b"
+      "size_bytes": 11032444,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-v2.0.7-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "ff373a5684a210535baca36e4c622cc90ff9ca6d118f73025497dd7737a18e38"
     },
     {
       "id": "startup",
       "name": "序曲",
-      "version": "2.1.8",
+      "version": "2.1.9",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "zap",
-        "accent": "#818CF8"
+        "accent": "#818CF8",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9.svg",
+        "sha256": "f3c10ce716015316ab49d483174806e5dce2c2e06e27ac47ba252eb254528e3f",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9-cover.png",
+            "sha256": "82e3238c9d6f1ca6e6ff7ad7b5121628ad7c66d75c99860825b838256248b231"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9-cover.svg",
+            "sha256": "f3c10ce716015316ab49d483174806e5dce2c2e06e27ac47ba252eb254528e3f"
+          }
+        }
       },
       "summary": "开机启动顺序调度、备份恢复与 3D 机甲开屏动画。",
       "description": "将并发自启项编排为错峰调度队列以缓解开机卡顿，并提供 60fps 全屏 3D 机甲开屏动画与启动项快照备份。",
       "highlights": [
-        "可视化开机启动顺序编排与延迟控制",
-        "全屏 60fps 3D 机甲开屏过场动画",
-        "一键备份与恢复本机启动项快照"
+        "错峰启动",
+        "3D 开屏动画",
+        "启动项快照"
       ],
       "latest_change": "优化启动项快照格式，提升冷启动稳定性",
-      "size_bytes": 7278401,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/startup-v2.1.8-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.8-x86_64-pc-windows-msvc.zip",
-      "sha256": "b27642b0b059ab55a6823fa654b9c675f551007876ad77f9aa9ab3703fd20044"
+      "size_bytes": 8193976,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-v2.1.9-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.9-x86_64-pc-windows-msvc.zip",
+      "sha256": "2ef8c95574ababcfe7903ab256e4c0f90ef3ed41e1721f823bbe63b8f8291537"
     },
     {
       "id": "netguard",
       "name": "静界",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "shield",
-        "accent": "#34D399"
+        "accent": "#34D399",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8.svg",
+        "sha256": "74bcab9798a72c7ba59b8da063b3ab36d441160f7ce1030ff3c5b797ddaabd5e",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8-cover.png",
+            "sha256": "c8c1dcb7854d9d2f133ef1ad12580b53e109b3a2cc579935ebcd5d1f15df2edf"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8-cover.svg",
+            "sha256": "74bcab9798a72c7ba59b8da063b3ab36d441160f7ce1030ff3c5b797ddaabd5e"
+          }
+        }
       },
       "summary": "应用一键断网、临时放行更新与 GitHub 版本代查。",
       "description": "基于系统防火墙规则封装的应用级网络边界工具，一键阻断后台联网，支持定时临时放行与 GitHub 版本代查。",
       "highlights": [
-        "原生防火墙规则实现应用级一键断网",
-        "支持定时临时放行并到期自动恢复",
-        "内置 GitHub Release 最新版本代查"
+        "应用断网",
+        "定时放行",
+        "GitHub 查更新"
       ],
       "latest_change": "正式版发布，支持一键断网与临时放行",
-      "size_bytes": 7729679,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/netguard-v1.0.7-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.7-x86_64-pc-windows-msvc.zip",
-      "sha256": "644cd2ab3eb6b16f6fda9521c59ed22704a5d061c03af195ba8c0d65bec099f1"
+      "size_bytes": 8642154,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-v1.0.8-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.8-x86_64-pc-windows-msvc.zip",
+      "sha256": "828756d0b09181ceeca529bf1c05d32f94140bf2f2d2c72a12c61cc22bfbfbb9"
     },
     {
       "id": "moyu-buddy",
       "name": "摸鱼搭子",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "eye",
         "accent": "#38BDF8",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/icons/moyu-buddy-1.2.5.png",
-        "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098"
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6.png",
+        "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6-cover.png",
+            "sha256": "88d4aa13e049001027d55243abeb1d365d8ce51aad1eb2f2582b3ae06111d086"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6-cover.svg",
+            "sha256": "4d574869435edaae6bdd658139c1a37b1cf8ef9d638a68e22891096c1e2ae272"
+          }
+        }
       },
       "summary": "本地摄像头智能望风、无痕切屏静音、兜底工作软件与灵动岛小表情联动。",
       "description": "本地视觉望风（画面不落盘，身份特征按需加密保存）：发现身后有人靠近时瞬间精准静音、无痕隐身/最小化/关闭摸鱼软件，并切换或自动启动兜底工作软件；支持全局快捷键一键恢复原样，并与 Lumi 灵动岛小表情深度联动。",
       "highlights": [
-        "L1 运动门控 + 本地 ONNX 人脸识别，支持可选的本人排除与人物标记",
-        "支持无痕隐身 / 最小化 / 强制关闭进程、Core Audio 精准静音与兜底工作软件启动",
-        "内置现场快照与全局快捷键 Ctrl+Shift+R 一键恢复原样，联动 Lumi 放哨/预警/装乖表情"
+        "本地人脸识别",
+        "窗口与静音联动",
+        "快捷键恢复"
       ],
       "latest_change": "新增离线身份守护和人物分级 · 本地摄像头识别、无痕隐身与快照恢复、兜底软件拉起及灵动岛小表情联动",
-      "size_bytes": 24311070,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/moyu-buddy-v1.2.5-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.5-x86_64-pc-windows-msvc.zip",
-      "sha256": "e2a03f788b6eed2e4e6a17943c521e7be4c9e977ee8b029a41fe568f33f68b22"
+      "size_bytes": 25240144,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-v1.2.6-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.6-x86_64-pc-windows-msvc.zip",
+      "sha256": "2b41c7756ac38e22f584b79d55617939f1e9697b7a5628d58ef60cbb25339fc4"
     },
     {
       "id": "tarot",
       "name": "星语",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "orbit",
         "accent": "#D8B679",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/icons/tarot-1.1.6.png",
-        "sha256": "f3cf10cce98d208ab1f3adda0a3e8eeea4123c07f16ac729230715bb55ea7f30"
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7.png",
+        "sha256": "f3cf10cce98d208ab1f3adda0a3e8eeea4123c07f16ac729230715bb55ea7f30",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7-cover.png",
+            "sha256": "4da468e9d6f83e626a96ff527d7d9e481ca2d8b3181734b6f9bdeaa3ed668d75"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7-cover.svg",
+            "sha256": "ceb79a591fa4b955a2107194515e40a1088b1e7d931384fd4457d8e0fd6a73e3"
+          }
+        }
       },
       "summary": "1909 经典韦特 78 张塔罗占卜，含星尘星盘、物理切牌、3 排全牌桌与 3D 翻牌。",
       "description": "Lumi · 星语典藏沉浸版：原生 Rust + Slint 复刻 1909 经典韦特 78 张塔罗占卜全流程，支持动态月相、黑曜金/羊皮卷双主题、强制洗牌与物理切牌仪式、78 张 3 排直觉选牌、贝塞尔飞牌与 3D 翻牌、离线 78 牌详解与宿主 AI 深度推演。",
       "highlights": [
-        "完整 78 张 1909 经典韦特塔罗（22 大阿卡纳 + 56 小阿卡纳）与三层原画容灾",
-        "洗牌锁序 + 物理切牌 + 3 排 78 张全牌桌 + 贝塞尔飞牌与 3D 翻牌动效",
-        "支持设置中心侧边栏嵌入、独立顶层窗口、深浅主题联动与宿主 AI 推演"
+        "78 张韦特牌",
+        "3D 翻牌",
+        "可选 AI 推演"
       ],
       "latest_change": "AI 深度推演支持流式显示，断流后切换到离线解读，重置牌阵不再显示旧回复。",
-      "size_bytes": 7754899,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-0245/tarot-v1.1.6-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "5cbd340454af65cf356432cf36320b12be48f9f95bef9a53c61dfad18bc4a7fd"
+      "size_bytes": 8687081,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-v1.1.7-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "0032956b245bb255fc76ffd14e037f04d4c0ef23d68715f8ea2585d5c939ba3e"
+    },
+    {
+      "id": "snap-translate",
+      "name": "译影",
+      "version": "0.2.1",
+      "kind": "sidecar",
+      "runtime": "Sidecar",
+      "min_host_version": "0.1.0",
+      "icon": {
+        "key": "zap",
+        "accent": "#2563EB",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1.png",
+        "sha256": "605b3acdbcd61fba1c11f7017c52c7f9920271609e15866feb5dcc9dc9355f58",
+        "cover": {
+          "file": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1-cover.png",
+            "sha256": "3b82cca2a0a31bc7e5aaefdb8b0be26baab9a1a91afe2c0356e2520a22f61e04"
+          },
+          "vector": {
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1-cover.svg",
+            "sha256": "8ed628077d9af1801fc993c5d50da5dd73c3a8da4cf7eb9332ac736a5c5a52a3"
+          }
+        }
+      },
+      "summary": "快捷截图提字、原位覆盖译文、中英快译与对照回复，支持零占用离线兜底。",
+      "description": "面向 Lumi 的轻量独立 Sidecar 截图提字与快译插件。默认采用 Windows 原生 OCR 与免 Key 在线主力引擎（Google / Edge / MyMemory），在设置中心原生管理面板支持按需下载 CTranslate2 (INT8) 离线模型并自动置灰未下载项，可手动触发宿主受管 AI 精译与回复润色，日常零 Token 消耗。",
+      "highlights": [
+        "截图提字即译",
+        "对照译文回复",
+        "原生面板管模型"
+      ],
+      "latest_change": "v0.2.0：接入设置中心侧边栏与 native-panel 原生管理面板，未下载离线模型自动置灰并提供下载按钮，合并编译与零警告修复",
+      "size_bytes": 8787423,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-v0.2.1-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/snap-translate-v0.2.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "1224b90d8f5cc191b668a1333cdb0bc214e5cc4da7f54987b91adfc00bf1fbfc"
     }
   ]
 }
