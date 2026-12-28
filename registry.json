@@ -11,15 +11,15 @@
       "icon": {
         "key": "coins",
         "accent": "#F5C16C",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6.svg",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/salary-2.2.6.svg",
         "sha256": "bb5b72dd51e58a431c701cc8e8cce9744994fbd0149da08dade8824b1a1597ef",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/salary-2.2.6-cover.png",
             "sha256": "68b865c89cdb9aabed7778630e9ed1c347122f12c94fd974ea0d9220199ffb53"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-2.2.6-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/salary-2.2.6-cover.svg",
             "sha256": "bb5b72dd51e58a431c701cc8e8cce9744994fbd0149da08dade8824b1a1597ef"
           }
         }
@@ -32,10 +32,10 @@
         "一键隐藏金额"
       ],
       "latest_change": "新增收入页、带薪休息计时、午休扣除和单日加班记录。",
-      "size_bytes": 1179774,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/salary-v2.2.6-x86_64-pc-windows-msvc.zip",
+      "size_bytes": 1179748,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/salary-v2.2.6-x86_64-pc-windows-msvc.zip",
       "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/salary-v2.2.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "6e6d2ec3810d3fe46a2e556fc6ac178ec1b09aa7718da08c3f4833e344e56a8e"
+      "sha256": "a482c40eeba787d6708c74a89fa2f8a7a9b2d58d4b6b34f12b40b2a38c4c1554"
     },
     {
       "id": "wallpaper",
@@ -47,15 +47,15 @@
       "icon": {
         "key": "layers",
         "accent": "#6366F1",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8.svg",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/wallpaper-3.0.8.svg",
         "sha256": "c26aceb278875f4d5c7931a0af3a156fe42821013e5a0c769d179b651d5c8f08",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/wallpaper-3.0.8-cover.png",
             "sha256": "e9cd6459a82cb0ba57a9993776cd15779a271ac1e952eaae927e2665d5f4af37"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-3.0.8-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/wallpaper-3.0.8-cover.svg",
             "sha256": "c26aceb278875f4d5c7931a0af3a156fe42821013e5a0c769d179b651d5c8f08"
           }
         }
@@ -68,10 +68,10 @@
         "独立壁纸窗口"
       ],
       "latest_change": "重构独立管理窗口，新增壁纸亮度主题自动同步",
-      "size_bytes": 7746379,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/wallpaper-v3.0.8-x86_64-pc-windows-msvc.zip",
+      "size_bytes": 7742146,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/wallpaper-v3.0.8-x86_64-pc-windows-msvc.zip",
       "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/wallpaper-v3.0.8-x86_64-pc-windows-msvc.zip",
-      "sha256": "f80bd9aa4d23744f5e082725298ac7c707451e166f43a68603a5bce0ea11230e"
+      "sha256": "45afcb24f5c3a3e479456f5ed75ceb24e6973351b16f6df5d3072ecff69d3f85"
     },
     {
       "id": "notify",
@@ -83,15 +83,15 @@
       "icon": {
         "key": "message",
         "accent": "#A78BFA",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7.svg",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/notify-2.0.7.svg",
         "sha256": "dc8ed2cb552f830a65f603c190b853724ea2d9985c33f71693f69354bf1c16c7",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/notify-2.0.7-cover.png",
             "sha256": "47d1226a41716393594c18127b937c411244ab95e979d71d6e2d0494b1c15d84"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-2.0.7-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/notify-2.0.7-cover.svg",
             "sha256": "dc8ed2cb552f830a65f603c190b853724ea2d9985c33f71693f69354bf1c16c7"
           }
         }
@@ -104,30 +104,30 @@
         "直达聊天窗口"
       ],
       "latest_change": "新增飞书与企微适配，优化隐私模式动画",
-      "size_bytes": 11032444,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/notify-v2.0.7-x86_64-pc-windows-msvc.zip",
+      "size_bytes": 11032879,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/notify-v2.0.7-x86_64-pc-windows-msvc.zip",
       "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/notify-v2.0.7-x86_64-pc-windows-msvc.zip",
-      "sha256": "ff373a5684a210535baca36e4c622cc90ff9ca6d118f73025497dd7737a18e38"
+      "sha256": "825d037c4fc9d51be3f739962f894d1e7a0003a8cd33667f4ef230799af8c5fd"
     },
     {
       "id": "startup",
       "name": "序曲",
-      "version": "2.1.9",
+      "version": "2.1.10",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "zap",
         "accent": "#818CF8",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9.svg",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/startup-2.1.10.svg",
         "sha256": "f3c10ce716015316ab49d483174806e5dce2c2e06e27ac47ba252eb254528e3f",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/startup-2.1.10-cover.png",
             "sha256": "82e3238c9d6f1ca6e6ff7ad7b5121628ad7c66d75c99860825b838256248b231"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-2.1.9-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/startup-2.1.10-cover.svg",
             "sha256": "f3c10ce716015316ab49d483174806e5dce2c2e06e27ac47ba252eb254528e3f"
           }
         }
@@ -140,10 +140,10 @@
         "启动项快照"
       ],
       "latest_change": "优化启动项快照格式，提升冷启动稳定性",
-      "size_bytes": 8193976,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/startup-v2.1.9-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.9-x86_64-pc-windows-msvc.zip",
-      "sha256": "2ef8c95574ababcfe7903ab256e4c0f90ef3ed41e1721f823bbe63b8f8291537"
+      "size_bytes": 8194831,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/startup-v2.1.10-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/startup-v2.1.10-x86_64-pc-windows-msvc.zip",
+      "sha256": "4dca7c6a86b762d21030a1d5f75ddd48d16de7f73d0795dd03f0ab0dbdf9ec52"
     },
     {
       "id": "netguard",
@@ -155,15 +155,15 @@
       "icon": {
         "key": "shield",
         "accent": "#34D399",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8.svg",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/netguard-1.0.8.svg",
         "sha256": "74bcab9798a72c7ba59b8da063b3ab36d441160f7ce1030ff3c5b797ddaabd5e",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/netguard-1.0.8-cover.png",
             "sha256": "c8c1dcb7854d9d2f133ef1ad12580b53e109b3a2cc579935ebcd5d1f15df2edf"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-1.0.8-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/netguard-1.0.8-cover.svg",
             "sha256": "74bcab9798a72c7ba59b8da063b3ab36d441160f7ce1030ff3c5b797ddaabd5e"
           }
         }
@@ -176,30 +176,30 @@
         "GitHub 查更新"
       ],
       "latest_change": "正式版发布，支持一键断网与临时放行",
-      "size_bytes": 8642154,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/netguard-v1.0.8-x86_64-pc-windows-msvc.zip",
+      "size_bytes": 8661059,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/netguard-v1.0.8-x86_64-pc-windows-msvc.zip",
       "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/netguard-v1.0.8-x86_64-pc-windows-msvc.zip",
-      "sha256": "828756d0b09181ceeca529bf1c05d32f94140bf2f2d2c72a12c61cc22bfbfbb9"
+      "sha256": "c22c9de496883831cafbc1fb75c0e24cb0b9e4f3d6df20d1371422347f58f0fc"
     },
     {
       "id": "moyu-buddy",
       "name": "摸鱼搭子",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "eye",
         "accent": "#38BDF8",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/moyu-buddy-1.2.7.png",
         "sha256": "b2dedbe9431c82429ace34ad870923345e0d2a902f2045ff0eb629d8be98a098",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/moyu-buddy-1.2.7-cover.png",
             "sha256": "88d4aa13e049001027d55243abeb1d365d8ce51aad1eb2f2582b3ae06111d086"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-1.2.6-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/moyu-buddy-1.2.7-cover.svg",
             "sha256": "4d574869435edaae6bdd658139c1a37b1cf8ef9d638a68e22891096c1e2ae272"
           }
         }
@@ -212,30 +212,30 @@
         "快捷键恢复"
       ],
       "latest_change": "新增离线身份守护和人物分级 · 本地摄像头识别、无痕隐身与快照恢复、兜底软件拉起及灵动岛小表情联动",
-      "size_bytes": 25240144,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/moyu-buddy-v1.2.6-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.6-x86_64-pc-windows-msvc.zip",
-      "sha256": "2b41c7756ac38e22f584b79d55617939f1e9697b7a5628d58ef60cbb25339fc4"
+      "size_bytes": 25280297,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/moyu-buddy-v1.2.7-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/moyu-buddy-v1.2.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "5c7c2624145a31aff493896db3c81c2abb737540f8fe1d9f1ac94f36d78145ed"
     },
     {
       "id": "tarot",
       "name": "星语",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "orbit",
         "accent": "#D8B679",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/tarot-1.1.8.png",
         "sha256": "f3cf10cce98d208ab1f3adda0a3e8eeea4123c07f16ac729230715bb55ea7f30",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/tarot-1.1.8-cover.png",
             "sha256": "4da468e9d6f83e626a96ff527d7d9e481ca2d8b3181734b6f9bdeaa3ed668d75"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-1.1.7-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/tarot-1.1.8-cover.svg",
             "sha256": "ceb79a591fa4b955a2107194515e40a1088b1e7d931384fd4457d8e0fd6a73e3"
           }
         }
@@ -248,30 +248,30 @@
         "可选 AI 推演"
       ],
       "latest_change": "AI 深度推演支持流式显示，断流后切换到离线解读，重置牌阵不再显示旧回复。",
-      "size_bytes": 8687081,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/tarot-v1.1.7-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.7-x86_64-pc-windows-msvc.zip",
-      "sha256": "0032956b245bb255fc76ffd14e037f04d4c0ef23d68715f8ea2585d5c939ba3e"
+      "size_bytes": 8689811,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/tarot-v1.1.8-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/tarot-v1.1.8-x86_64-pc-windows-msvc.zip",
+      "sha256": "b4df9156bdb11e8f5c53bcc41fe88edc21182996916078e7bbe86c480250d30e"
     },
     {
       "id": "snap-translate",
       "name": "译影",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "zap",
         "accent": "#2563EB",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/snap-translate-0.2.2.png",
         "sha256": "605b3acdbcd61fba1c11f7017c52c7f9920271609e15866feb5dcc9dc9355f58",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/snap-translate-0.2.2-cover.png",
             "sha256": "3b82cca2a0a31bc7e5aaefdb8b0be26baab9a1a91afe2c0356e2520a22f61e04"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-0.2.1-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/snap-translate-0.2.2-cover.svg",
             "sha256": "8ed628077d9af1801fc993c5d50da5dd73c3a8da4cf7eb9332ac736a5c5a52a3"
           }
         }
@@ -284,10 +284,10 @@
         "原生面板管模型"
       ],
       "latest_change": "v0.2.0：接入设置中心侧边栏与 native-panel 原生管理面板，未下载离线模型自动置灰并提供下载按钮，合并编译与零警告修复",
-      "size_bytes": 8787423,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261228-1846/snap-translate-v0.2.1-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/snap-translate-v0.2.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "1224b90d8f5cc191b668a1333cdb0bc214e5cc4da7f54987b91adfc00bf1fbfc"
+      "size_bytes": 9231888,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-0014/snap-translate-v0.2.2-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/snap-translate-v0.2.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "e71b5dc4658616409ff98cc27993ded3122a1b0e5cca13e98f616a247de4f6c3"
     }
   ]
 }
