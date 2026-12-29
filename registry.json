@@ -256,22 +256,22 @@
     {
       "id": "snap-translate",
       "name": "译影",
-      "version": "0.2.3",
+      "version": "0.3.0",
       "kind": "sidecar",
       "runtime": "Sidecar",
       "min_host_version": "0.1.0",
       "icon": {
         "key": "zap",
         "accent": "#2563EB",
-        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-1410/snap-translate-0.2.3.png",
+        "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-snap-translate-v0.3.0/snap-translate-0.3.0.png",
         "sha256": "605b3acdbcd61fba1c11f7017c52c7f9920271609e15866feb5dcc9dc9355f58",
         "cover": {
           "file": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-1410/snap-translate-0.2.3-cover.png",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-snap-translate-v0.3.0/snap-translate-0.3.0-cover.png",
             "sha256": "3b82cca2a0a31bc7e5aaefdb8b0be26baab9a1a91afe2c0356e2520a22f61e04"
           },
           "vector": {
-            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-1410/snap-translate-0.2.3-cover.svg",
+            "url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-snap-translate-v0.3.0/snap-translate-0.3.0-cover.svg",
             "sha256": "8ed628077d9af1801fc993c5d50da5dd73c3a8da4cf7eb9332ac736a5c5a52a3"
           }
         }
@@ -284,10 +284,10 @@
         "原生面板管模型"
       ],
       "latest_change": "v0.2.0：接入设置中心侧边栏与 native-panel 原生管理面板，未下载离线模型自动置灰并提供下载按钮，合并编译与零警告修复",
-      "size_bytes": 9234221,
-      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-v20261229-1410/snap-translate-v0.2.3-x86_64-pc-windows-msvc.zip",
-      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/snap-translate-v0.2.3-x86_64-pc-windows-msvc.zip",
-      "sha256": "09108cc7835f0a2463f180d1fae72b21f9e802fb3a3d9cf89d0e6d941a4e5571"
+      "size_bytes": 9171001,
+      "download_url": "https://github.com/a1755252380/Lumi-plugins/releases/download/plugins-snap-translate-v0.3.0/snap-translate-v0.3.0-x86_64-pc-windows-msvc.zip",
+      "fallback_url": "https://github.com/a1755252380/Lumi-plugins/releases/latest/download/snap-translate-v0.3.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "59e646a8b31536bb3e0ac9a6d8899e3fe1beb8f5b855b3e1f6c7978d6bb66af9"
     }
   ]
 }
